@@ -1,0 +1,24 @@
+@import "tailwindcss";
+
+@font-face {
+    font-family: "YekanNewFace";
+    src: url("./assets/fonts/YekanNewFace/WebFonts/D3/Fonts/ttf/YekanNewFaceD3-Regular.ttf");
+}
+
+@theme{
+    --color-primaryColor: #f7f7f7;
+    --color-black: #292929;
+
+    --font-primaryFont: "YekanNewFace";
+}
+
+html{
+    direction: rtl;
+    @apply bg-primaryColor font-primaryFont
+}
+
+@layer components{
+    .dir-l{
+        direction: ltr;
+    }
+}
